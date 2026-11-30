@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full menu | Jazzy's Burger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Rubik:ital,wght@0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/auth.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header id="nav"></header>
+<main class="page">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / All products</div>
+    <h1>All <span class="accent">products</span></h1>
+    <div class="shop">
+      <aside class="filters" aria-label="Filters">
+        <div>
+          <h4>Filter by price</h4>
+          <div class="range">
+            <label>Minimum<input id="min" inputmode="numeric" placeholder="₦0"></label>
+            <label>Maximum<input id="max" inputmode="numeric" placeholder="₦200,000"></label>
+          </div>
+        </div>
+        <div>
+          <h4>Filter by category</h4>
+          <ul class="cats" id="cats"></ul>
+        </div>
+        <button class="reset" id="reset" type="button">Clear all filters</button>
+      </aside>
+      <section>
+        <div class="toolbar">
+          <label class="search"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input id="q" type="search" placeholder="Search burgers, combos, drinks…" aria-label="Search products"></label>
+          <select class="sort" id="sort" aria-label="Sort products">
+            <option value="default">Sort by: Default</option>
+            <option value="low">Price: Low to high</option>
+            <option value="high">Price: High to low</option>
+            <option value="rate">Top rated</option>
+            <option value="pop">Most popular</option>
+          </select>
+        </div>
+        <div id="results"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer id="footer"></footer>
+<script type="module" src="js/products.js"></script>
+</body>
+</html>

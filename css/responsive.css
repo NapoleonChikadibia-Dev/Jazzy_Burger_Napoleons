@@ -1,0 +1,969 @@
+/* =========================================================
+   RESPONSIVE LAYER: loaded last on every page.
+   Breakpoints: 1100 (small laptop) · 860 (tablet) · 600 (large phone) · 400 (small phone)
+   ========================================================= */
+
+/* ---------- global safety ---------- */
+html,
+body {
+  overflow-x: clip
+}
+
+.wrap {
+  width: min(1240px, 100% - clamp(32px, 6vw, 48px))
+}
+
+img,
+svg,
+canvas {
+  max-width: 100%
+}
+
+.grid>*,
+.cart-wrap>*,
+.pdp>*,
+.shop>*,
+.acc>*,
+.line>*,
+.dline>* {
+  min-width: 0
+}
+
+.add,
+.btn,
+.pill {
+  white-space: nowrap
+}
+
+/* ---------- nav ---------- */
+.logo {
+  flex: none;
+  display: grid;
+  place-items: center
+}
+
+.logo img {
+  height: 42px;
+  width: auto;
+  max-width: none
+}
+
+/* ---------- footer: centred, wordmark always fits ---------- */
+.mask {
+  font-size: min(14.5vw, 250px);
+  bottom: -.16em
+}
+
+.foot-tag {
+  text-wrap: balance
+}
+
+/* =========================================================
+   ≤ 1100px  small laptops
+   ========================================================= */
+@media (max-width:1100px) {
+  .hero-grid {
+    gap: 10px
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+
+  .related .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+
+  .foot-top {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 18px
+  }
+
+  .foot-badges {
+    flex-direction: row;
+    gap: 22px;
+    flex-wrap: wrap;
+    justify-content: center
+  }
+}
+
+/* =========================================================
+   ≤ 860px  tablets and phones
+   ========================================================= */
+@media (max-width:860px) {
+
+  /* nav */
+  .nav-in {
+    height: 66px;
+    gap: 10px
+  }
+
+  .logo {
+    padding: 5px 8px;
+    border-radius: 14px
+  }
+
+  .logo img {
+    height: 34px
+  }
+
+  .nav-actions {
+    gap: 8px
+  }
+
+  .pill {
+    padding: 9px 14px;
+    font-size: 14px
+  }
+
+  /* hero: chef on top, everything centred */
+  .hero {
+    padding: 16px 0 56px;
+    text-align: center
+  }
+
+  .hero-grid {
+    gap: 6px
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center
+  }
+
+  .hero .lede {
+    margin-inline: auto
+  }
+
+  .hero .ctas {
+    justify-content: center
+  }
+
+  .chip {
+    margin-bottom: 18px
+  }
+
+  .stage {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto
+  }
+
+  .bubble {
+    font-size: 15px;
+    max-width: 120px;
+    left: 0;
+    top: 2%
+  }
+
+  .scrollcue {
+    display: none
+  }
+
+  .blob-r {
+    display: none
+  }
+
+  /* section headings */
+  .sec-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px
+  }
+
+  .eyebrow {
+    justify-content: center
+  }
+
+  .tabs {
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex-wrap: nowrap
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none
+  }
+
+  .tabs button {
+    flex: none
+  }
+
+  /* story sections: text centred on top, the 3D burger only lives in "What's inside" */
+  .inside .copy,
+  .delivery .copy,
+  .app .copy {
+    margin: 0 auto;
+    text-align: center;
+    max-width: 560px
+  }
+
+  .inside .lede,
+  .delivery .lede,
+  .app .lede {
+    margin-inline: auto
+  }
+
+  .mlabels {
+    justify-content: center
+  }
+
+  .delivery,
+  .app {
+    padding: 72px 0 !important;
+    min-height: 0 !important
+  }
+
+  .steps {
+    text-align: left
+  }
+
+  .stores {
+    justify-content: center
+  }
+
+  .menu {
+    padding: 72px 0
+  }
+
+  .more {
+    margin-top: 44px !important
+  }
+
+  /* grids */
+  .grid,
+  .shop .grid,
+  .related .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px
+  }
+
+  /* products page: filters become a compact bar */
+  .page {
+    padding: 28px 0 72px
+  }
+
+  .page h1 {
+    font-size: clamp(36px, 9vw, 56px)
+  }
+
+  .shop {
+    gap: 22px;
+    margin-top: 20px
+  }
+
+  .filters {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    background: #FBF8F5;
+    border-radius: 20px;
+    padding: 16px
+  }
+
+  .filters h4 {
+    margin-bottom: 8px;
+    font-size: 13px
+  }
+
+  .filters>* {
+    min-width: 0
+  }
+
+  .range {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .range input {
+    min-width: 0
+  }
+
+  .shop {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .cats {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px
+  }
+
+  .cats::-webkit-scrollbar {
+    display: none
+  }
+
+  .cats li {
+    flex: none
+  }
+
+  .cats label {
+    background: #fff;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 14px;
+    gap: 8px;
+    white-space: nowrap
+  }
+
+  .cats label:has(input:checked) {
+    border-color: var(--red);
+    background: #FFF1F0;
+    color: var(--red)
+  }
+
+  .cats label {
+    position: relative
+  }
+
+  .cats input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none
+  }
+
+  .cats .ico {
+    font-size: 16px
+  }
+
+  .reset {
+    justify-self: center
+  }
+
+  .toolbar {
+    gap: 10px
+  }
+
+  .search {
+    min-width: 0;
+    flex: 1 1 100%;
+    padding: 12px 18px
+  }
+
+  .sort {
+    flex: 1 1 100%
+  }
+
+  .group h2 {
+    justify-content: center
+  }
+
+  /* product page */
+  .pdp {
+    gap: 24px;
+    margin-top: 14px
+  }
+
+  .pdp-media {
+    border-radius: 22px
+  }
+
+  .pdp-actions {
+    position: sticky;
+    bottom: 0;
+    background: #fff;
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -12px 24px -16px rgba(58, 32, 21, .25);
+    padding: 12px 0;
+    margin-top: 18px;
+    z-index: 5;
+    flex-wrap: nowrap
+  }
+
+  .pdp-actions .btn {
+    flex: 1;
+    justify-content: center
+  }
+
+  .opts-form {
+    max-width: none
+  }
+
+  /* cart */
+  .cart-wrap {
+    gap: 22px
+  }
+
+  .summary {
+    position: static
+  }
+
+  /* account */
+  .acc {
+    gap: 20px
+  }
+
+  .acc-side {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 18px
+  }
+
+  .acc-side::-webkit-scrollbar {
+    display: none
+  }
+
+  .acc-side .who {
+    display: none
+  }
+
+  .acc-side a {
+    flex: none;
+    white-space: nowrap;
+    padding: 10px 14px
+  }
+
+  .acc-main h2 {
+    text-align: center
+  }
+
+  /* footer: one centred column */
+  .foot {
+    padding: 64px 0 28px;
+    text-align: center
+  }
+
+  .foot-mid {
+    flex-direction: column;
+    align-items: center;
+    gap: 22px
+  }
+
+  .foot-mid>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center
+  }
+
+  .foot-mid>.socials {
+    flex-direction: row;
+    gap: 12px
+  }
+
+  .contact {
+    justify-content: center
+  }
+
+  .socials {
+    justify-content: center
+  }
+
+  .foot-bot {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding-bottom: calc(14.5vw + 10px)
+  }
+
+  .foot-bot span:last-child {
+    justify-content: center
+  }
+
+  /* mini chef */
+  #host {
+    width: 120px
+  }
+
+  #mini {
+    width: 120px;
+    height: 86px;
+    border-radius: 18px
+  }
+
+  #say {
+    width: 190px;
+    font-size: 13px;
+    padding: 10px 12px
+  }
+}
+
+/* =========================================================
+   ≤ 600px  phones: product cards turn horizontal so names fit
+   ========================================================= */
+@media (max-width:600px) {
+
+  /* product cards: Jazzy's own mobile layout. Photo on top, name + time, rating + price, add button */
+  .grid,
+  .shop .grid,
+  .related .grid {
+    grid-template-columns: 1fr;
+    gap: 22px
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 8px 18px;
+    border-radius: 24px;
+    background: #F6F4F2
+  }
+
+  .card:hover {
+    transform: none;
+    box-shadow: none
+  }
+
+  .thumb {
+    aspect-ratio: 16/10;
+    border-radius: 18px
+  }
+
+  .card>.heart {
+    top: 18px;
+    right: 18px;
+    left: auto;
+    width: 34px;
+    height: 34px
+  }
+
+  .thumb .badge {
+    top: 12px;
+    left: 12px;
+    font-size: 11px;
+    padding: 4px 10px
+  }
+
+  .card-body {
+    padding: 16px 10px 0;
+    gap: 8px
+  }
+
+  .card-body .row:first-child {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px
+  }
+
+  .card h3 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0;
+    color: var(--ink)
+  }
+
+  .card .time {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink)
+  }
+
+  .card-body .row:last-of-type {
+    margin-bottom: 12px;
+    flex-wrap: nowrap;
+    gap: 12px
+  }
+
+  .card .rate {
+    font-size: 13px
+  }
+
+  .price {
+    font-size: 19px
+  }
+
+  .add {
+    margin-top: 0;
+    padding: 11px 20px;
+    font-size: 15px
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 13vw, 64px)
+  }
+
+  h2 {
+    font-size: clamp(34px, 10vw, 52px)
+  }
+
+  .ctas {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch
+  }
+
+  .ctas .btn {
+    justify-content: center
+  }
+
+  .locbar .wrap {
+    justify-content: center;
+    text-align: center;
+    gap: 8px
+  }
+
+  .locbar .chips {
+    margin: 0;
+    justify-content: center
+  }
+
+  .locbar em {
+    display: none
+  }
+
+  /* drawer + side-cart lines: price under the name */
+  .dline,
+  .dlines .dline {
+    grid-template-columns: 56px minmax(0, 1fr)
+  }
+
+  .dline .dprice {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+    margin-top: -4px
+  }
+
+  .dline .mini {
+    grid-row: 1/3
+  }
+
+  .summary dt {
+    white-space: nowrap
+  }
+
+  /* cart lines */
+  .line {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 12px;
+    padding: 10px
+  }
+
+  .line .right {
+    grid-column: 1/-1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 2px 0;
+    border-top: 1px dashed var(--line)
+  }
+
+  .line h3 {
+    font-size: 17px
+  }
+
+  .promo {
+    flex-wrap: nowrap
+  }
+
+  /* options + steps */
+  .opt {
+    padding: 11px 14px
+  }
+
+  .steps li {
+    padding: 14px 16px;
+    gap: 14px
+  }
+
+  .track li {
+    font-size: 11px
+  }
+
+  .board li {
+    grid-template-columns: 30px 36px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 8px 12px
+  }
+
+  .board .avatar {
+    width: 34px;
+    height: 34px;
+    font-size: 12px
+  }
+
+  .rank-me {
+    justify-content: center;
+    text-align: center
+  }
+
+  .order-foot {
+    justify-content: center
+  }
+
+  .foot-tag {
+    font-size: 26px
+  }
+
+  .foot-logo {
+    height: 60px
+  }
+}
+
+/* =========================================================
+   ≤ 400px  small phones
+   ========================================================= */
+@media (max-width:400px) {
+  .loc span {
+    max-width: 56px;
+    overflow: hidden;
+    text-overflow: ellipsis
+  }
+
+  .pill-dark {
+    padding: 9px 12px
+  }
+
+  .cities {
+    gap: 8px
+  }
+
+  .otp input {
+    width: 58px;
+    height: 62px
+  }
+
+  .stores {
+    flex-direction: column;
+    align-items: stretch
+  }
+
+  .store {
+    justify-content: center
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%
+  }
+}
+
+/* =========================================================
+   ICONS: one set, sized to the text they sit in
+   ========================================================= */
+.ic {
+  display: inline-block;
+  vertical-align: -.18em;
+  flex: none
+}
+
+.btn .ic,
+.pill .ic,
+.store .ic {
+  vertical-align: 0
+}
+
+.btn {
+  gap: 10px
+}
+
+.star {
+  color: var(--yellow);
+  vertical-align: -2px;
+  margin-right: 2px
+}
+
+.rate {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px
+}
+
+.pdp-meta .star {
+  vertical-align: -3px
+}
+
+.chip .ic {
+  color: var(--red)
+}
+
+.loc .ic:first-child {
+  color: var(--red)
+}
+
+.loc .ic:last-child {
+  opacity: .6
+}
+
+.locmenu .tick {
+  background: var(--red);
+  color: #fff
+}
+
+.locmenu .tick .ic {
+  width: 12px;
+  height: 12px
+}
+
+.foot-badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px
+}
+
+.foot-badges span::before {
+  content: none !important
+}
+
+.foot-badges .ic {
+  color: var(--yellow)
+}
+
+.cats .ico {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--red);
+  border: 1px solid var(--line)
+}
+
+.done .tick .ic {
+  width: 34px;
+  height: 34px
+}
+
+.track i .ic {
+  width: 16px;
+  height: 16px
+}
+
+.dx,
+.locbar .x,
+.host-x {
+  display: grid;
+  place-items: center
+}
+
+.back,
+.alt a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px
+}
+
+.heart .ic {
+  display: block
+}
+
+.heart[aria-pressed="true"] .ic {
+  fill: var(--red)
+}
+
+.acct-menu .ic {
+  color: var(--muted)
+}
+
+.acct-menu .out .ic {
+  color: var(--red)
+}
+
+/* =========================================================
+   SPACING FIXES (mobile)
+   ========================================================= */
+.menu .more {
+  position: relative;
+  z-index: 1;
+  clear: both
+}
+
+@media (max-width:860px) {
+  .menu .more {
+    margin-top: 40px !important;
+    padding-top: 4px
+  }
+
+  .cats .ico {
+    width: 26px;
+    height: 26px;
+    border: 0;
+    background: none
+  }
+}
+
+@media (max-width:600px) {
+
+  /* phones: the big chef already lives in the hero, so the corner chef would only cover text */
+  #host {
+    display: none !important
+  }
+
+  .delivery,
+  .app {
+    padding: 56px 0 !important
+  }
+
+  .menu {
+    padding-bottom: 56px
+  }
+}
+
+/* entrance: plays once when an element scrolls into view; resting state is always visible */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px)
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+.rise {
+  animation: rise .7s cubic-bezier(.2, .8, .2, 1) both;
+  animation-delay: var(--d, 0ms)
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .rise {
+    animation: none
+  }
+}
+
+@media (max-width:600px) {
+  .pdp-actions {
+    gap: 10px
+  }
+
+  .pdp-actions .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 14px 16px;
+    font-size: 16px
+  }
+
+  .qty {
+    flex: none
+  }
+
+  .tabs {
+    padding: 5px;
+    gap: 4px
+  }
+
+  .tabs button {
+    padding: 9px 14px;
+    font-size: 14px
+  }
+}

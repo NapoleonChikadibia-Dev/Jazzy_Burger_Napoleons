@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in | Jazzy's Burger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Rubik:ital,wght@0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/auth.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="auth" data-page="login">
+<main class="auth-wrap">
+  <aside class="auth-art">
+    <canvas id="burgerArt" aria-hidden="true"></canvas>
+    <a href="index.html" class="auth-logo"><img src="img/logo.webp" alt="Jazzy's Burger home"></a>
+    <p class="auth-quote">The <em class="script yel">Jazz</em><br>is in every bite.</p>
+  </aside>
+  <section class="auth-form">
+    <a class="back" href="index.html"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Back to Jazzy's</a>
+    <h1>Log <span class="accent">in</span></h1>
+    <p class="sub">Good to see you again. Log in to check out and see your orders.</p>
+    <form id="form" novalidate>
+      <label class="field"><span>Email address <i>*</i></span><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+      <label class="field"><span>Password <i>*</i></span><span class="pw"><input id="pass" type="password" autocomplete="current-password" placeholder="Your password" required><button type="button" class="eye" aria-label="Show password" data-eye><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
+      <a class="link right" href="forgot.html">Forgot your password?</a>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-red wide" id="submit" disabled>Log in</button>
+    </form>
+    <p class="alt">Not a member yet? <a href="signup.html" id="toSignup">Create an account</a></p>
+  </section>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
